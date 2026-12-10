@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Elite Medical Billing Services | Medical Billing for Small Practices</title>
+<meta name="description" content="Elite Medical Billing Services handles billing for small providers, with deep experience in chiropractic care. Clean claims out, clean claims back, and you get paid faster. Serving practices in any state since 2016." />
+<meta name="theme-color" content="#0d3b3e" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Elite Medical Billing Services" />
+<meta property="og:description" content="Clean claims out, clean claims back, and you get paid faster. Medical billing for small practices, with deep experience in chiropractic care." />
+<meta property="og:site_name" content="Elite Medical Billing Services" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+<style>
+  :root{
+    --ink:#0d3b3e;          /* deep teal ink */
+    --ink-2:#0c4a4e;
+    --teal:#167d82;         /* primary action */
+    --teal-dk:#0f5e62;
+    --gold:#c08a3e;         /* warm micro-accent */
+    --paper:#faf8f3;        /* warm off-white */
+    --paper-2:#f2efe7;
+    --line:#e4ded2;
+    --text:#243133;
+    --muted:#5a6a6c;
+    --white:#ffffff;
+    --radius:14px;
+    --shadow:0 1px 2px rgba(13,59,62,.06), 0 12px 30px rgba(13,59,62,.08);
+    --maxw:1160px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    color:var(--text);background:var(--paper);line-height:1.6;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  }
+  h1,h2,h3{font-family:'Fraunces',Georgia,serif;color:var(--ink);line-height:1.12;font-weight:500;letter-spacing:-.01em}
+  h1{font-size:clamp(2.1rem,4.6vw,3.5rem)}
+  h2{font-size:clamp(1.7rem,3.2vw,2.5rem)}
+  h3{font-size:1.2rem;font-weight:600}
+  p{color:var(--text)}
+  a{color:var(--teal-dk);text-decoration:none}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  .eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:14px}
+  .lead{font-size:1.15rem;color:var(--muted)}
+
+  /* buttons */
+  .btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:1rem;
+    padding:14px 24px;border-radius:999px;border:1.5px solid transparent;cursor:pointer;transition:all .18s ease}
+  .btn-primary{background:var(--teal);color:#fff;box-shadow:0 8px 20px rgba(22,125,130,.25)}
+  .btn-primary:hover{background:var(--teal-dk);transform:translateY(-1px)}
+  .btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--teal);color:var(--teal-dk)}
+
+  /* header */
+  header{position:sticky;top:0;z-index:50;background:rgba(250,248,243,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .brand .mark{width:40px;height:40px;flex:none}
+  .brand .wordmark{display:flex;flex-direction:column;line-height:1}
+  .brand .wordmark .l1{font-family:'Fraunces',serif;font-weight:600;font-size:1.18rem;color:var(--ink);letter-spacing:.02em}
+  .brand .wordmark .l2{font-size:.62rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-top:3px}
+  .navlinks{display:flex;align-items:center;gap:30px}
+  .navlinks a{color:var(--ink);font-weight:500;font-size:.95rem}
+  .navlinks a:hover{color:var(--teal)}
+  .navlinks .btn{padding:10px 18px;font-size:.92rem}
+  .menu-btn{display:none;background:none;border:none;cursor:pointer;padding:8px}
+  .menu-btn span{display:block;width:24px;height:2px;background:var(--ink);margin:5px 0;transition:.2s}
+
+  /* hero */
+  .hero{position:relative;overflow:hidden;background:
+      radial-gradient(1200px 500px at 85% -10%, rgba(22,125,130,.10), transparent 60%),
+      var(--paper)}
+  .hero .wrap{padding-top:72px;padding-bottom:72px;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+  .hero h1 span{color:var(--teal)}
+  .hero p.lead{margin-top:20px;max-width:34ch}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+  .truststrip{margin-top:40px;display:flex;flex-wrap:wrap;gap:10px 26px;padding-top:26px;border-top:1px solid var(--line);font-size:.86rem;color:var(--muted);font-weight:500}
+  .truststrip b{color:var(--ink);font-weight:600}
+
+  /* hero card */
+  .hero-card{background:var(--white);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:30px}
+  .hero-card h3{color:var(--ink);margin-bottom:4px}
+  .hero-card .kcard{display:flex;align-items:flex-start;gap:14px;padding:16px 0;border-bottom:1px solid var(--paper-2)}
+  .hero-card .kcard:last-child{border-bottom:none;padding-bottom:0}
+  .hero-card .num{flex:none;width:34px;height:34px;border-radius:9px;background:var(--paper-2);color:var(--teal-dk);
+    font-weight:700;display:grid;place-items:center;font-family:'Fraunces',serif}
+  .hero-card .kcard p{font-size:.92rem;color:var(--muted);margin-top:2px}
+  .hero-card .kcard strong{color:var(--ink);font-size:.98rem}
+
+  /* sections */
+  section{padding:84px 0}
+  .section-head{max-width:640px;margin-bottom:46px}
+  .section-head.center{margin-left:auto;margin-right:auto;text-align:center}
+  .section-head p{margin-top:16px;font-size:1.08rem;color:var(--muted)}
+  .alt{background:var(--paper-2)}
+  .ink-section{background:var(--ink);color:#dfeceb}
+  .ink-section h2,.ink-section h3{color:#fff}
+  .ink-section .eyebrow{color:#5bbdc0}
+
+  /* problem / shift */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+  .shift-card{background:var(--white);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow)}
+  .shift-card h3{color:var(--teal-dk);margin-bottom:10px}
+
+  /* service grid */
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow);transition:transform .18s ease,box-shadow .18s ease}
+  .card:hover{transform:translateY(-3px);box-shadow:0 1px 2px rgba(13,59,62,.06),0 20px 40px rgba(13,59,62,.12)}
+  .card .ico{width:44px;height:44px;border-radius:11px;background:linear-gradient(135deg,var(--teal),var(--teal-dk));display:grid;place-items:center;margin-bottom:16px}
+  .card .ico svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:1.8}
+  .card h3{margin-bottom:8px}
+  .card p{font-size:.94rem;color:var(--muted)}
+  .tag{display:inline-block;margin-top:14px;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);background:rgba(192,138,62,.1);padding:4px 10px;border-radius:999px}
+
+  /* PIP band */
+  .pip{display:grid;grid-template-columns:1fr 320px;gap:48px;align-items:center}
+  .pip .stat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:30px;text-align:center}
+  .pip .stat .big{font-family:'Fraunces',serif;font-size:3.2rem;color:#fff;line-height:1}
+  .pip .stat .lbl{color:#9fc4c3;font-size:.9rem;margin-top:8px}
+  .pip .stat .sub{display:block;margin-top:18px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);font-size:.92rem;color:#cfe3e2}
+
+  /* steps */
+  .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;counter-reset:step}
+  .step{position:relative;padding-top:18px}
+  .step .n{width:38px;height:38px;border-radius:50%;background:var(--white);border:2px solid var(--teal);color:var(--teal-dk);font-weight:700;font-family:'Fraunces',serif;display:grid;place-items:center;margin-bottom:14px}
+  .step h3{font-size:1.02rem;margin-bottom:6px}
+  .step p{font-size:.9rem;color:var(--muted)}
+
+  /* pricing */
+  .price-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:860px;margin:0 auto}
+  .price{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:34px;box-shadow:var(--shadow);text-align:center}
+  .price .amt{font-family:'Fraunces',serif;font-size:2.6rem;color:var(--ink);margin:8px 0}
+  .price .amt small{font-size:1rem;color:var(--muted);font-weight:400}
+  .price p{color:var(--muted);font-size:.95rem}
+  .price .or{display:grid;place-items:center}
+  .addon-note{text-align:center;color:var(--muted);margin-top:24px;font-size:.95rem}
+
+  /* contact */
+  .contact-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:48px;align-items:start}
+  .contact-info h3{margin-bottom:18px}
+  .contact-info .row{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--line)}
+  .contact-info .row:last-child{border-bottom:none}
+  .contact-info .row svg{width:20px;height:20px;stroke:var(--teal);fill:none;stroke-width:1.8;flex:none;margin-top:3px}
+  .contact-info .row a,.contact-info .row span{color:var(--text);font-weight:500}
+  .contact-info .row small{display:block;color:var(--muted);font-weight:400;font-size:.85rem}
+  form{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:32px;box-shadow:var(--shadow)}
+  form h3{margin-bottom:6px}
+  form .sub{color:var(--muted);font-size:.92rem;margin-bottom:22px}
+  .field{margin-bottom:16px}
+  label{display:block;font-size:.85rem;font-weight:600;color:var(--ink);margin-bottom:6px}
+  input,textarea,select{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;font:inherit;color:var(--text);background:var(--paper);transition:border-color .15s}
+  input:focus,textarea:focus,select:focus{outline:none;border-color:var(--teal);background:#fff}
+  textarea{resize:vertical;min-height:110px}
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+  form .btn-primary{width:100%;justify-content:center;margin-top:6px}
+  .form-note{font-size:.8rem;color:var(--muted);margin-top:14px;text-align:center}
+  .form-msg{display:none;padding:14px 16px;border-radius:10px;font-size:.95rem;margin-top:16px}
+  .form-msg.ok{display:block;background:#e7f3ef;color:#17603f;border:1px solid #bfe0d2}
+  .form-msg.err{display:block;background:#fdecec;color:#9a2b2b;border:1px solid #f3c7c7}
+
+  /* footer */
+  footer{background:var(--ink);color:#aec7c6;padding:46px 0 34px}
+  footer .frow{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+  footer .brand .l1{color:#fff}
+  footer a{color:#cfe3e2}
+  footer .fnote{font-size:.82rem;color:#7fa3a2;margin-top:18px;padding-top:18px;border-top:1px solid rgba(255,255,255,.1);max-width:60ch}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;gap:36px;padding-top:48px;padding-bottom:56px}
+    .split,.pip,.contact-grid{grid-template-columns:1fr;gap:28px}
+    .grid{grid-template-columns:1fr 1fr}
+    .steps{grid-template-columns:1fr 1fr}
+    .pip .stat{max-width:340px}
+    .navlinks{position:fixed;inset:74px 0 auto 0;background:var(--paper);flex-direction:column;align-items:stretch;gap:0;padding:8px 24px 20px;border-bottom:1px solid var(--line);display:none}
+    .navlinks.open{display:flex}
+    .navlinks a{padding:14px 0;border-bottom:1px solid var(--line)}
+    .navlinks .btn{margin-top:12px;justify-content:center}
+    .menu-btn{display:block}
+    section{padding:60px 0}
+  }
+  @media (max-width:560px){
+    .grid,.steps,.price-grid{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="brand" aria-label="Elite Medical Billing Services home">
+      <svg class="mark" viewBox="0 0 48 48" aria-hidden="true">
+        <rect x="2" y="2" width="44" height="44" rx="11" fill="#0d3b3e"/>
+        <path d="M11 27 h7 l3 -9 l5 15 l3 -8 h8" fill="none" stroke="#5bbdc0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="34.5" cy="25" r="1.8" fill="#c08a3e"/>
+      </svg>
+      <span class="wordmark">
+        <span class="l1">Elite</span>
+        <span class="l2">Medical Billing</span>
+      </span>
+    </a>
+    <nav class="navlinks" id="nav">
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#pip">PIP &amp; Auto</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="btn btn-primary">Free billing audit</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<a id="top"></a>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Medical billing for small practices</div>
+      <h1>Clean claims out, clean claims back, and you <span>get paid faster</span>.</h1>
+      <p class="lead">Elite Medical Billing Services takes billing off your front desk and turns it into a predictable, monitored process. We work with small providers across the country, with particular depth in chiropractic care.</p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-primary">Start with a free billing audit</a>
+        <a href="#how" class="btn btn-ghost">See how it works</a>
+      </div>
+      <div class="truststrip">
+        <span><b>Since 2016</b></span>
+        <span><b>Based in</b> New Port Richey, FL</span>
+        <span><b>Serving providers</b> in any state</span>
+        <span><b>PIP &amp; Auto</b> claims specialists</span>
+      </div>
+    </div>
+    <div class="hero-card" aria-label="What you can expect">
+      <h3>What changes in about three months</h3>
+      <p style="color:var(--muted);font-size:.92rem;margin-bottom:8px">Most practices see and feel the difference in income and efficiency.</p>
+      <div class="kcard"><div class="num">~2wk</div><div><strong>Faster payment</strong><p>Clean claims paid in about two weeks instead of two to three months.</p></div></div>
+      <div class="kcard"><div class="num">↓</div><div><strong>Fewer denials</strong><p>Errors are caught before claims go out, not after the money is lost.</p></div></div>
+      <div class="kcard"><div class="num">✓</div><div><strong>Steady revenue</strong><p>Collections never stall when the office is short-staffed.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROBLEM / SHIFT ============ -->
+<section class="alt" id="why">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <div class="eyebrow">Why billing slips</div>
+        <h2>Most practices lose money they already earned.</h2>
+        <p class="lead" style="margin-top:18px">Insurance carriers generate a steady stream of denials and errors, and most practices do not have the time or the specialized knowledge to chase them down. Sometimes the account was set up wrong from the start. Other times the problem shows up on the back end and no one in the office knows how to resolve it. Claims age out, timely filing windows close, and the revenue is simply gone.</p>
+        <p style="margin-top:16px;color:var(--muted)">When billing lives inside the practice, it also slows down whenever someone is out sick, having a hard day, or leaves and a replacement has to learn the role from scratch.</p>
+      </div>
+      <div class="shift-card">
+        <h3>What outsourcing changes</h3>
+        <p>With billing handled outside the practice, collections never depend on what is happening in the office on any given day. We are always submitting, always following up, and always watching claims as they move, so problems get caught before they cost you.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">What we do</div>
+      <h2>End to end billing, handled for you.</h2>
+      <p>From the first pre-bill report to the final appeal, every claim is watched by a person who knows what carriers look for.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></div>
+        <h3>Pre-bill claim scrubbing</h3>
+        <p>Every claim is reviewed by hand before it goes out. The software and the clearinghouse catch some errors; the rest is what carriers reject. Catching those up front means payment in about two weeks instead of two or three months.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 019-9 9 9 0 010 18"/><path d="M3 12h6"/><path d="M6 9l-3 3 3 3"/></svg></div>
+        <h3>Denials, errors &amp; appeals</h3>
+        <p>Denials and rejections come straight back to us. We correct what we can on the spot and file the appeals, bringing in your office only when a claim genuinely needs it.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
+        <h3>Aging &amp; AR recovery</h3>
+        <p>We work the aging report and chase unpaid claims that are still within timely filing, so money you have already earned does not slip away.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M8 14h4"/></svg></div>
+        <h3>Payment posting (EOBs)</h3>
+        <p>Explanations of benefits are pulled from the carriers, the clearinghouse, and your office, then posted so every patient balance is accurate, including anything the patient still owes.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 2l3 3 4 .5-3 3 .7 4-3.7-2-3.7 2 .7-4-3-3L9 5z"/></svg></div>
+        <h3>Credentialing &amp; insurance setup</h3>
+        <p>Credentialing with the major carriers and clean insurance setup, so accounts are built correctly from the beginning instead of fixed later.</p>
+        <span class="tag">Add-on service</span>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/></svg></div>
+        <h3>Staff training</h3>
+        <p>We train your front-desk and billing staff to understand insurance and collections, so patient conversations are handled with a clear, confident perspective.</p>
+        <span class="tag">Add-on service</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PIP / AUTO ============ -->
+<section class="ink-section" id="pip">
+  <div class="wrap">
+    <div class="pip">
+      <div>
+        <div class="eyebrow">A specialty most billers avoid</div>
+        <h2>PIP and auto claims, done right and done on time.</h2>
+        <p style="margin-top:18px;color:#cfe3e2;font-size:1.08rem">PIP and auto claims are the most profitable claims a practice handles, and the most time-sensitive. Benefits run out, and the filing window for auto claims is only 35 days. Carriers routinely claim they never received a bill that was faxed on time.</p>
+        <p style="margin-top:16px;color:#9fc4c3">We keep every fax confirmation and treat proof of timely filing as part of the job, not an afterthought.</p>
+      </div>
+      <div class="stat">
+        <div class="big">99.9%</div>
+        <div class="lbl">success getting carriers to accept proof of timely filing</div>
+        <span class="sub">35-day filing window on auto claims, tracked on every submission.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section id="how">
+  <div class="wrap">
+    <div class="section-head center">
+      <div class="eyebrow">How it works</div>
+      <h2>A streamlined process, start to finish.</h2>
+      <p>We work inside your existing billing system, by remote login or directly if it is cloud based, with access to your clearinghouse and the carrier portals.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Audit</h3><p>We audit your billing software to find where money is being lost and where efficiency has slipped, and clean those problems up right away.</p></div>
+      <div class="step"><div class="n">2</div><h3>Connect</h3><p>We log into your system, clearinghouse, and carrier portals so the work runs without adding to your office's load.</p></div>
+      <div class="step"><div class="n">3</div><h3>Scrub &amp; submit</h3><p>We run a pre-bill report and scrub every claim by hand. Simple fixes we make on the spot; anything that needs your input goes to the front desk, then out the door once corrected.</p></div>
+      <div class="step"><div class="n">4</div><h3>Post &amp; reconcile</h3><p>Payments are posted from the EOBs so every account reflects the correct balance, including what the patient still owes.</p></div>
+      <div class="step"><div class="n">5</div><h3>Appeal &amp; monitor</h3><p>Denials and errors come back to us for correction or appeal, and we keep monitoring claims so problems are caught before the money is lost.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section class="alt" id="pricing">
+  <div class="wrap">
+    <div class="section-head center">
+      <div class="eyebrow">Pricing</div>
+      <h2>Simple and flexible.</h2>
+      <p>Choose the model that fits your practice. We will recommend the one that makes the most sense for your claim volume.</p>
+    </div>
+    <div class="price-grid">
+      <div class="price">
+        <h3>Per claim</h3>
+        <div class="amt">$5.50<small> / claim</small></div>
+        <p>A flat, predictable rate for every claim we handle. Straightforward for practices with steady volume.</p>
+      </div>
+      <div class="price">
+        <h3>Percentage of collections</h3>
+        <div class="amt">5&ndash;10%<small> of collections</small></div>
+        <p>We are paid on what we collect, scaled to your volume, so our work is tied directly to your revenue.</p>
+      </div>
+    </div>
+    <p class="addon-note">Credentialing and in-office staff training are available for an additional fee.</p>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <div class="eyebrow">About</div>
+        <h2>Billing is the whole job here, not a side task.</h2>
+        <p class="lead" style="margin-top:18px">Elite Medical Billing Services has been helping small providers collect what they have earned since 2016. We run billing for practices across the country from New Port Richey, Florida, with particular depth in chiropractic care.</p>
+        <p style="margin-top:16px;color:var(--muted)">The goal is always the same. A streamlined, monitored process where clean claims go out, clean claims come back, and you get paid faster, with turnaround that keeps improving and revenue you can count on.</p>
+      </div>
+      <div class="shift-card">
+        <h3>Who we help</h3>
+        <p>Small providers who want billing off their plate, chiropractic clinics in particular, and any practice carrying PIP or auto claims that need speed, accuracy, and proof of timely filing. We can work with a provider in any state.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="alt" id="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="eyebrow">Get started</div>
+        <h2 style="margin-bottom:16px">Let's find the money your billing is leaving on the table.</h2>
+        <p style="color:var(--muted);margin-bottom:24px">Tell us a little about your practice and we will set up a free billing audit. There is no cost to see where claims are slipping and what it would take to fix it.</p>
+        <div class="row">
+          <svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3-8.6A2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.3 1.8.6 2.6a2 2 0 01-.5 2.1L8.1 9.9a16 16 0 006 6l1.5-1.1a2 2 0 012.1-.5c.8.3 1.7.5 2.6.6a2 2 0 011.7 2z"/></svg>
+          <span><a href="tel:+17278775207">727-877-5207</a><small>Office line</small></span>
+        </div>
+        <div class="row">
+          <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+          <span><a href="mailto:dawnodomembs@gmail.com">dawnodomembs@gmail.com</a><small>Email</small></span>
+        </div>
+        <div class="row">
+          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>New Port Richey, FL 34655<small>Serving providers nationwide</small></span>
+        </div>
+      </div>
+
+      <form id="leadForm" novalidate>
+        <h3>Request a free billing audit</h3>
+        <p class="sub">We usually respond within one business day.</p>
+
+        <!-- honeypot (must stay empty) -->
+        <div class="hp" aria-hidden="true">
+          <label>Do not fill this in <input type="text" name="hp_field_a" tabindex="-1" autocomplete="off" /></label>
+        </div>
+        <input type="hidden" name="_ts" id="_ts" value="" />
+
+        <div class="field">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" autocomplete="name" required />
+        </div>
+        <div class="field">
+          <label for="practice">Practice name</label>
+          <input type="text" id="practice" name="serviceType" placeholder="e.g. Coastal Chiropractic" autocomplete="organization" />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required />
+        </div>
+        <div class="field">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel" />
+        </div>
+        <div class="field">
+          <label for="message">What's going on with your billing?</label>
+          <textarea id="message" name="message" placeholder="Tell us about your practice, your current billing setup, and where things are slipping."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" id="submitBtn">Request my free audit</button>
+        <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+        <p class="form-note">Your information is used only to contact you about billing services. We never share it.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="frow">
+      <a href="#top" class="brand">
+        <svg class="mark" viewBox="0 0 48 48" aria-hidden="true">
+          <rect x="2" y="2" width="44" height="44" rx="11" fill="#0c4a4e"/>
+          <path d="M11 27 h7 l3 -9 l5 15 l3 -8 h8" fill="none" stroke="#5bbdc0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="34.5" cy="25" r="1.8" fill="#c08a3e"/>
+        </svg>
+        <span class="wordmark"><span class="l1">Elite</span><span class="l2" style="color:#c08a3e">Medical Billing</span></span>
+      </a>
+      <div style="text-align:right;font-size:.9rem">
+        <a href="tel:+17278775207">727-877-5207</a> &nbsp;·&nbsp;
+        <a href="mailto:dawnodomembs@gmail.com">dawnodomembs@gmail.com</a>
+      </div>
+    </div>
+    <p class="fnote">Elite Medical Billing Services · New Port Richey, FL · Serving small providers nationwide since 2016. Medical billing, denials and appeals, aging recovery, credentialing, and PIP / auto claims for chiropractic and small medical practices.</p>
+  </div>
+</footer>
+
+<!-- ===================================================================== -->
+<!-- AVOLV WEBSITE-CHAT SNIPPET GOES HERE.                                   -->
+<!-- In Avolv, open Marketing > Channels, set the title/greeting/color,      -->
+<!-- check "Show the chat widget on my site," click Save & get snippet,      -->
+<!-- and paste the line it gives you right below this comment. It looks like:-->
+<!-- <script src="https://api.avolv.ai/api/webchat/widget.js" data-key="wc_XXXX" async></script> -->
+<!-- ===================================================================== -->
+
+<script>
+  // ---- Avolv lead endpoint config -------------------------------------------
+  // The Avolv team (tenant) slug. Create the Avolv team with this exact slug.
+  const BUSINESS_SLUG = "elite-medical-billing";
+  const AVOLV_API = "https://api.avolv.ai/api/marketing/lead-ingestion";
+  // ---------------------------------------------------------------------------
+
+  // Mobile nav
+  const menuBtn = document.getElementById('menuBtn');
+  const nav = document.getElementById('nav');
+  menuBtn.addEventListener('click', () => nav.classList.toggle('open'));
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => nav.classList.remove('open')));
+
+  // Stamp form load time for spam protection
+  document.getElementById('_ts').value = Date.now().toString();
+
+  // Lead form submit -> Avolv
+  const form = document.getElementById('leadForm');
+  const msg = document.getElementById('formMsg');
+  const btn = document.getElementById('submitBtn');
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    msg.className = 'form-msg';
+    msg.textContent = '';
+
+    const fd = new FormData(form);
+    const payload = {
+      name: (fd.get('name') || '').toString().trim(),
+      email: (fd.get('email') || '').toString().trim(),
+      phone: (fd.get('phone') || '').toString().trim(),
+      message: (fd.get('message') || '').toString().trim(),
+      serviceType: (fd.get('serviceType') || '').toString().trim(),
+      source: 'Website',
+      business: BUSINESS_SLUG,
+      hp_field_a: (fd.get('hp_field_a') || '').toString(),
+      _ts: (fd.get('_ts') || '').toString(),
+      pageUrl: window.location.href
+    };
+
+    if (!payload.name || !payload.email) {
+      msg.className = 'form-msg err';
+      msg.textContent = 'Please add your name and email so we can reach you.';
+      return;
+    }
+
+    btn.disabled = true;
+    const original = btn.textContent;
+    btn.textContent = 'Sending…';
+
+    try {
+      const res = await fetch(AVOLV_API + '?business=' + encodeURIComponent(BUSINESS_SLUG), {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      if (res.ok) {
+        form.reset();
+        document.getElementById('_ts').value = Date.now().toString();
+        msg.className = 'form-msg ok';
+        msg.textContent = 'Thank you. Your request came through and we will be in touch within one business day.';
+      } else {
+        throw new Error('Request failed with status ' + res.status);
+      }
+    } catch (err) {
+      msg.className = 'form-msg err';
+      msg.innerHTML = 'Something went wrong sending the form. Please call <a href="tel:+17278775207">727-877-5207</a> or email <a href="mailto:dawnodomembs@gmail.com">dawnodomembs@gmail.com</a>.';
+    } finally {
+      btn.disabled = false;
+      btn.textContent = original;
+    }
+  });
+</script>
+</body>
+</html>
