@@ -6,8 +6,8 @@ Static single-page marketing site. No build step. `index.html` is the whole site
 Render Static Site: Build Command empty, Publish Directory `.`
 
 ## Avolv wiring
-- **Lead form** posts to `https://api.avolv.ai/api/marketing/lead-ingestion?business=elite-medical-billing`
-  The tenant slug `elite-medical-billing` is set in the `<script>` block at the bottom of `index.html` (`BUSINESS_SLUG`). The Avolv team must be created with this exact slug, and must have pipeline stages and an admin user, or leads are rejected.
+- **Lead form** posts to `https://api.avolv.ai/api/marketing/lead-ingestion?business=<team-id>`
+  Wired to Dawn's Avolv team ID `cmxhmgbyj007tog3yv7ilkg1o`, set as `BUSINESS_ID` in the `<script>` block at the bottom of `index.html`. The ID is used instead of the slug so a rename never breaks the form. The team must have pipeline stages and an admin user, or leads are rejected.
 - **Chat bubble**: paste the Avolv webchat snippet where marked near the bottom of `index.html` (search for "AVOLV WEBSITE-CHAT SNIPPET GOES HERE"). Generate it in Avolv under Marketing > Channels.
 
 ## Notes

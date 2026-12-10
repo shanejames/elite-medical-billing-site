@@ -482,8 +482,9 @@
 
 <script>
   // ---- Avolv lead endpoint config -------------------------------------------
-  // The Avolv team (tenant) slug. Create the Avolv team with this exact slug.
-  const BUSINESS_SLUG = "elite-medical-billing";
+  // Dawn's Avolv team ID (immutable). The endpoint matches on id, slug, or name;
+  // the ID is used here so a rename or slug change never breaks the form.
+  const BUSINESS_ID = "cmxhmgbyj007tog3yv7ilkg1o";
   const AVOLV_API = "https://api.avolv.ai/api/marketing/lead-ingestion";
   // ---------------------------------------------------------------------------
 
@@ -514,7 +515,7 @@
       message: (fd.get('message') || '').toString().trim(),
       serviceType: (fd.get('serviceType') || '').toString().trim(),
       source: 'Website',
-      business: BUSINESS_SLUG,
+      business: BUSINESS_ID,
       hp_field_a: (fd.get('hp_field_a') || '').toString(),
       _ts: (fd.get('_ts') || '').toString(),
       pageUrl: window.location.href
@@ -531,7 +532,7 @@
     btn.textContent = 'Sending…';
 
     try {
-      const res = await fetch(AVOLV_API + '?business=' + encodeURIComponent(BUSINESS_SLUG), {
+      const res = await fetch(AVOLV_API + '?business=' + encodeURIComponent(BUSINESS_ID), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload)
